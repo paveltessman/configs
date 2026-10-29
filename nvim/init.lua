@@ -1,4 +1,5 @@
 require("vim-keymaps")
+require("kb-layout")
 
 local cwd = vim.fn.getcwd()
 if cwd:match(".*life$") or cwd:match(".*life/") then
