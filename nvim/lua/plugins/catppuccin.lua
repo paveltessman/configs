@@ -68,6 +68,13 @@ return {
                         Structure = { fg = colors.text },
                         Macro = { fg = colors.text },
                         ["@lsp.type.enumMember.rust"] = { fg = colors.text },
+                        markdownCodeBlock  = {fg = colors.text},
+                        markdownCode  = {fg = colors.text},
+                        markdownH1 = {fg = colors.text},
+                        markdownH2 = {fg = colors.text},
+                        markdownH3 = {fg = colors.text},
+                        markdownHeadingDelimiter = {fg = colors.text},
+                        markdownListMarker = {fg = colors.text},
                     }
                 end,
             },
