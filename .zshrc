@@ -25,6 +25,7 @@ alias new="${SYNCED_DIR}/scripts/new-repo.sh"
 alias gs="git status"
 alias ga="git add"
 alias gd="git diff"
+alias gl="git log -1"
 alias gdgb="git branch -vv | grep ': gone]' | awk '{print \$1}' | xargs git branch -D"
 
 alias p3="python3"
@@ -40,3 +41,7 @@ bindkey '^X^E' edit-command-line
 if test -f "${SYNCED_DIR}/zsh_override.sh"; then
     source  "${SYNCED_DIR}/zsh_override.sh"
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/pashahome/.local/bin:$PATH"
