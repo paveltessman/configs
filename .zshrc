@@ -22,6 +22,15 @@ alias tk="tmux kill-session -t"
 alias ts="${SYNCED_DIR}/scripts/start-tmux.sh"
 alias new="${SYNCED_DIR}/scripts/new-repo.sh"
 
+_ts() {
+    (( CURRENT == 2 )) || return 1
+
+    local -a projects
+    projects=("$HOME"/workspace/*(N-/))
+    compadd -- "${projects[@]:t}"
+}
+compdef _ts ts "${SYNCED_DIR}/scripts/start-tmux.sh"
+
 alias gs="git status"
 alias ga="git add"
 alias gd="git diff"
