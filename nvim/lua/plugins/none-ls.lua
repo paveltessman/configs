@@ -17,6 +17,7 @@ return {
                 require("null-ls").builtins.formatting.prettier.with({
                     filetypes = { "markdown" },
                     prefer_local = "node_modules/.bin",
+                    extra_args = { "--prose-wrap", "always", "--print-width", "88" },
                 }),
                 require("none-ls.diagnostics.flake8").with({
                     prefer_local = ".venv/bin",
